@@ -1,0 +1,149 @@
+{
+  "window": 10,
+  "rul_cap": 125.0,
+  "note": "degradation = y < 125; capped = y == 125",
+  "summary": [
+    {
+      "segment": "all",
+      "model": "const_mean",
+      "mean_bearing_mae": 43.32443148605556,
+      "mean_bearing_rmse": 51.307467737695426,
+      "n": 9081
+    },
+    {
+      "segment": "all",
+      "model": "gbdt",
+      "mean_bearing_mae": 37.99145300704718,
+      "mean_bearing_rmse": 45.41208972926022,
+      "n": 9081
+    },
+    {
+      "segment": "all",
+      "model": "gbdt_cap_guard",
+      "mean_bearing_mae": 37.16199064520988,
+      "mean_bearing_rmse": 46.044471077970364,
+      "n": 9081
+    },
+    {
+      "segment": "degradation",
+      "model": "const_mean",
+      "mean_bearing_mae": 58.772713520992426,
+      "mean_bearing_rmse": 67.4235521140645,
+      "n": 1658
+    },
+    {
+      "segment": "degradation",
+      "model": "gbdt",
+      "mean_bearing_mae": 40.58724227626441,
+      "mean_bearing_rmse": 46.37037723020747,
+      "n": 1658
+    },
+    {
+      "segment": "degradation",
+      "model": "gbdt_cap_guard",
+      "mean_bearing_mae": 42.01701116934114,
+      "mean_bearing_rmse": 48.27429764750944,
+      "n": 1658
+    },
+    {
+      "segment": "capped",
+      "model": "const_mean",
+      "mean_bearing_mae": 12.616993507803574,
+      "mean_bearing_rmse": 12.616993507803572,
+      "n": 7423
+    },
+    {
+      "segment": "capped",
+      "model": "gbdt",
+      "mean_bearing_mae": 21.60132351329804,
+      "mean_bearing_rmse": 27.598269072141342,
+      "n": 7423
+    },
+    {
+      "segment": "capped",
+      "model": "gbdt_cap_guard",
+      "mean_bearing_mae": 18.336939083817033,
+      "mean_bearing_rmse": 25.562775076333946,
+      "n": 7423
+    }
+  ],
+  "degradation_gbdt_wins": [
+    [
+      "Bearing1_1",
+      23.5,
+      57.1
+    ],
+    [
+      "Bearing1_2",
+      12.7,
+      52.5
+    ],
+    [
+      "Bearing1_3",
+      46.5,
+      52.5
+    ],
+    [
+      "Bearing2_1",
+      36.0,
+      52.1
+    ],
+    [
+      "Bearing2_2",
+      12.6,
+      52.5
+    ],
+    [
+      "Bearing2_4",
+      73.6,
+      97.2
+    ],
+    [
+      "Bearing2_5",
+      47.8,
+      52.3
+    ],
+    [
+      "Bearing3_1",
+      20.0,
+      49.2
+    ],
+    [
+      "Bearing3_2",
+      38.1,
+      49.3
+    ],
+    [
+      "Bearing3_3",
+      43.8,
+      52.3
+    ],
+    [
+      "Bearing3_4",
+      14.2,
+      50.9
+    ],
+    [
+      "Bearing3_5",
+      19.9,
+      61.6
+    ]
+  ],
+  "degradation_gbdt_losses": [
+    [
+      "Bearing1_4",
+      67.9,
+      57.6
+    ],
+    [
+      "Bearing1_5",
+      93.3,
+      92.3
+    ],
+    [
+      "Bearing2_3",
+      58.8,
+      52.1
+    ]
+  ]
+}

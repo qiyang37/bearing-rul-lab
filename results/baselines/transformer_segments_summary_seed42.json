@@ -1,0 +1,140 @@
+{
+  "window": 10,
+  "rul_cap": 125.0,
+  "epochs": 150,
+  "base_seed": 42,
+  "device": "cuda",
+  "d_model": 32,
+  "nhead": 4,
+  "layers": 2,
+  "note": "degradation = y < 125; capped = y == 125; gbdt recomputed in-fold",
+  "summary": [
+    {
+      "segment": "all",
+      "model": "transformer",
+      "mean_bearing_mae": 37.574859984983746,
+      "mean_bearing_rmse": 45.85110108430249,
+      "phm08_total": 6544650.1494260505,
+      "n": 9081
+    },
+    {
+      "segment": "all",
+      "model": "gbdt",
+      "mean_bearing_mae": 37.99145300704718,
+      "mean_bearing_rmse": 45.41208972926022,
+      "phm08_total": 6279118.88717901,
+      "n": 9081
+    },
+    {
+      "segment": "degradation",
+      "model": "transformer",
+      "mean_bearing_mae": 41.12141927152081,
+      "mean_bearing_rmse": 47.42603310481491,
+      "phm08_total": 4632419.037804544,
+      "n": 1658
+    },
+    {
+      "segment": "degradation",
+      "model": "gbdt",
+      "mean_bearing_mae": 40.58724227626441,
+      "mean_bearing_rmse": 46.37037723020747,
+      "phm08_total": 4487768.123345501,
+      "n": 1658
+    },
+    {
+      "segment": "capped",
+      "model": "transformer",
+      "mean_bearing_mae": 26.26938173752323,
+      "mean_bearing_rmse": 31.206551575654295,
+      "phm08_total": 1912231.111621507,
+      "n": 7423
+    },
+    {
+      "segment": "capped",
+      "model": "gbdt",
+      "mean_bearing_mae": 21.60132351329804,
+      "mean_bearing_rmse": 27.598269072141342,
+      "phm08_total": 1791350.7638335081,
+      "n": 7423
+    }
+  ],
+  "degradation_tf_wins_vs_gbdt": [
+    [
+      "Bearing1_3",
+      29.2,
+      46.5
+    ],
+    [
+      "Bearing1_4",
+      66.9,
+      67.9
+    ],
+    [
+      "Bearing1_5",
+      84.1,
+      93.3
+    ],
+    [
+      "Bearing2_3",
+      58.0,
+      58.8
+    ],
+    [
+      "Bearing3_1",
+      18.8,
+      20.0
+    ],
+    [
+      "Bearing3_3",
+      41.0,
+      43.8
+    ],
+    [
+      "Bearing3_5",
+      12.9,
+      19.9
+    ]
+  ],
+  "degradation_tf_losses_vs_gbdt": [
+    [
+      "Bearing1_1",
+      28.5,
+      23.5
+    ],
+    [
+      "Bearing1_2",
+      20.0,
+      12.7
+    ],
+    [
+      "Bearing2_1",
+      44.9,
+      36.0
+    ],
+    [
+      "Bearing2_2",
+      20.4,
+      12.6
+    ],
+    [
+      "Bearing2_4",
+      74.6,
+      73.6
+    ],
+    [
+      "Bearing2_5",
+      55.1,
+      47.8
+    ],
+    [
+      "Bearing3_2",
+      38.9,
+      38.1
+    ],
+    [
+      "Bearing3_4",
+      23.5,
+      14.2
+    ]
+  ]
+}

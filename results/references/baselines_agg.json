@@ -1,0 +1,28 @@
+{
+  "window": 10,
+  "rul_cap": 125.0,
+  "labels": "RUL(t)=min((N-1)-t, 125) cycles",
+  "aggregate": [
+    {
+      "model": "const_mean",
+      "mean_bearing_mae": 43.32443148605556,
+      "mean_bearing_rmse": 51.307467737695426,
+      "phm08_total": 12496944.742893754,
+      "n": 9081
+    },
+    {
+      "model": "tis_median_life",
+      "mean_bearing_mae": 81.88157676594794,
+      "mean_bearing_rmse": 89.45170146195565,
+      "phm08_total": 111950529.1588123,
+      "n": 9081
+    },
+    {
+      "model": "gbdt",
+      "mean_bearing_mae": 37.99145300704718,
+      "mean_bearing_rmse": 45.41208972926022,
+      "phm08_total": 6279118.88717901,
+      "n": 9081
+    }
+  ]
+}

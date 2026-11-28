@@ -1,0 +1,185 @@
+{
+  "gate": {
+    "mae": 40.6,
+    "phm08": 4488000.0,
+    "wins": 10,
+    "rule": "所有seed全部满足三条才叫stable",
+    "win_criterion": "严格小于，不取整"
+  },
+  "per_seed": {
+    "42": {
+      "deg_mae": 38.54962170334716,
+      "deg_phm08": 1569110.308199332,
+      "wins": 10,
+      "win_list": [
+        "Bearing1_1",
+        "Bearing1_3",
+        "Bearing1_4",
+        "Bearing1_5",
+        "Bearing2_3",
+        "Bearing2_4",
+        "Bearing2_5",
+        "Bearing3_2",
+        "Bearing3_3",
+        "Bearing3_5"
+      ],
+      "pass_mae": true,
+      "pass_phm08": true,
+      "pass_wins": true
+    },
+    "43": {
+      "deg_mae": 38.437276304722815,
+      "deg_phm08": 2810733.3646258735,
+      "wins": 9,
+      "win_list": [
+        "Bearing1_3",
+        "Bearing1_4",
+        "Bearing1_5",
+        "Bearing2_3",
+        "Bearing2_4",
+        "Bearing2_5",
+        "Bearing3_2",
+        "Bearing3_3",
+        "Bearing3_5"
+      ],
+      "pass_mae": true,
+      "pass_phm08": true,
+      "pass_wins": false
+    },
+    "44": {
+      "deg_mae": 36.01742052822064,
+      "deg_phm08": 1448337.355903477,
+      "wins": 11,
+      "win_list": [
+        "Bearing1_1",
+        "Bearing1_3",
+        "Bearing1_4",
+        "Bearing1_5",
+        "Bearing2_3",
+        "Bearing2_4",
+        "Bearing2_5",
+        "Bearing3_1",
+        "Bearing3_2",
+        "Bearing3_3",
+        "Bearing3_5"
+      ],
+      "pass_mae": true,
+      "pass_phm08": true,
+      "pass_wins": true
+    }
+  },
+  "mean_std": {
+    "deg_mae": {
+      "mean": 37.66810617876354,
+      "std": 1.4306389166484974
+    },
+    "deg_phm08": {
+      "mean": 1942727.0095762275,
+      "std": 754137.1233446166
+    },
+    "wins": {
+      "mean": 10.0,
+      "std": 1.0
+    }
+  },
+  "win_loss_matrix": {
+    "Bearing1_1": {
+      "42": "win",
+      "43": "loss",
+      "44": "win"
+    },
+    "Bearing1_2": {
+      "42": "loss",
+      "43": "loss",
+      "44": "loss"
+    },
+    "Bearing1_3": {
+      "42": "win",
+      "43": "win",
+      "44": "win"
+    },
+    "Bearing1_4": {
+      "42": "win",
+      "43": "win",
+      "44": "win"
+    },
+    "Bearing1_5": {
+      "42": "win",
+      "43": "win",
+      "44": "win"
+    },
+    "Bearing2_1": {
+      "42": "loss",
+      "43": "loss",
+      "44": "loss"
+    },
+    "Bearing2_2": {
+      "42": "loss",
+      "43": "loss",
+      "44": "loss"
+    },
+    "Bearing2_3": {
+      "42": "win",
+      "43": "win",
+      "44": "win"
+    },
+    "Bearing2_4": {
+      "42": "win",
+      "43": "win",
+      "44": "win"
+    },
+    "Bearing2_5": {
+      "42": "win",
+      "43": "win",
+      "44": "win"
+    },
+    "Bearing3_1": {
+      "42": "loss",
+      "43": "loss",
+      "44": "win"
+    },
+    "Bearing3_2": {
+      "42": "win",
+      "43": "win",
+      "44": "win"
+    },
+    "Bearing3_3": {
+      "42": "win",
+      "43": "win",
+      "44": "win"
+    },
+    "Bearing3_4": {
+      "42": "loss",
+      "43": "loss",
+      "44": "loss"
+    },
+    "Bearing3_5": {
+      "42": "win",
+      "43": "win",
+      "44": "win"
+    }
+  },
+  "always_loss_bearings": [
+    "Bearing1_2",
+    "Bearing2_1",
+    "Bearing2_2",
+    "Bearing3_4"
+  ],
+  "always_win_bearings": [
+    "Bearing1_3",
+    "Bearing1_4",
+    "Bearing1_5",
+    "Bearing2_3",
+    "Bearing2_4",
+    "Bearing2_5",
+    "Bearing3_2",
+    "Bearing3_3",
+    "Bearing3_5"
+  ],
+  "flip_bearings": [
+    "Bearing1_1",
+    "Bearing3_1"
+  ],
+  "verdict": "not_stable",
+  "note": "smoke 产物 seed777 已删除，不参与统计；margin 最窄的两行是 seed42 的 2_1(+0.23 输) 与 3_5(-0.16 赢)"
+}

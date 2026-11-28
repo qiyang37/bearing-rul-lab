@@ -1,0 +1,176 @@
+{
+  "protocol": "LOBO; per-fold CNN encoder (60ep) + downstream; gate vs gbdt_hand",
+  "seed": 44,
+  "models": [
+    "gbdt_hand",
+    "gbdt_emb",
+    "gbdt_fusion",
+    "gbdt_avg"
+  ],
+  "summary": [
+    {
+      "segment": "all",
+      "model": "gbdt_hand",
+      "mean_bearing_mae": 37.99145300704718,
+      "phm08_total": 6279118.88717901,
+      "n": 9081
+    },
+    {
+      "segment": "all",
+      "model": "gbdt_emb",
+      "mean_bearing_mae": 43.22910084229075,
+      "phm08_total": 3206529.4488393855,
+      "n": 9081
+    },
+    {
+      "segment": "all",
+      "model": "gbdt_fusion",
+      "mean_bearing_mae": 42.07201688456428,
+      "phm08_total": 2948419.506980922,
+      "n": 9081
+    },
+    {
+      "segment": "all",
+      "model": "gbdt_avg",
+      "mean_bearing_mae": 38.70773683789973,
+      "phm08_total": 2987888.369111752,
+      "n": 9081
+    },
+    {
+      "segment": "degradation",
+      "model": "gbdt_hand",
+      "mean_bearing_mae": 40.58724227626441,
+      "phm08_total": 4487768.123345501,
+      "n": 1658
+    },
+    {
+      "segment": "degradation",
+      "model": "gbdt_emb",
+      "mean_bearing_mae": 38.45297827611591,
+      "phm08_total": 891759.0575779096,
+      "n": 1658
+    },
+    {
+      "segment": "degradation",
+      "model": "gbdt_fusion",
+      "mean_bearing_mae": 38.201321227605455,
+      "phm08_total": 856659.0835093523,
+      "n": 1658
+    },
+    {
+      "segment": "degradation",
+      "model": "gbdt_avg",
+      "mean_bearing_mae": 36.01742052822064,
+      "phm08_total": 1448337.355903477,
+      "n": 1658
+    },
+    {
+      "segment": "capped",
+      "model": "gbdt_hand",
+      "mean_bearing_mae": 21.60132351329804,
+      "phm08_total": 1791350.7638335081,
+      "n": 7423
+    },
+    {
+      "segment": "capped",
+      "model": "gbdt_emb",
+      "mean_bearing_mae": 40.09708909785314,
+      "phm08_total": 2314770.391261476,
+      "n": 7423
+    },
+    {
+      "segment": "capped",
+      "model": "gbdt_fusion",
+      "mean_bearing_mae": 39.391977149683555,
+      "phm08_total": 2091760.4234715698,
+      "n": 7423
+    },
+    {
+      "segment": "capped",
+      "model": "gbdt_avg",
+      "mean_bearing_mae": 30.849206305575592,
+      "phm08_total": 1539551.013208275,
+      "n": 7423
+    }
+  ],
+  "primary": "gbdt_fusion",
+  "primary_wins_vs_gbdt_hand": [
+    [
+      "Bearing1_1",
+      10.2,
+      23.5
+    ],
+    [
+      "Bearing1_3",
+      28.0,
+      46.5
+    ],
+    [
+      "Bearing1_4",
+      35.8,
+      67.9
+    ],
+    [
+      "Bearing1_5",
+      72.6,
+      93.3
+    ],
+    [
+      "Bearing2_3",
+      57.6,
+      58.8
+    ],
+    [
+      "Bearing2_4",
+      66.9,
+      73.6
+    ],
+    [
+      "Bearing2_5",
+      28.0,
+      47.8
+    ],
+    [
+      "Bearing3_3",
+      30.4,
+      43.8
+    ]
+  ],
+  "primary_losses_vs_gbdt_hand": [
+    [
+      "Bearing1_2",
+      34.2,
+      12.7
+    ],
+    [
+      "Bearing2_1",
+      40.1,
+      36.0
+    ],
+    [
+      "Bearing2_2",
+      21.9,
+      12.6
+    ],
+    [
+      "Bearing3_1",
+      30.8,
+      20.0
+    ],
+    [
+      "Bearing3_2",
+      41.6,
+      38.1
+    ],
+    [
+      "Bearing3_4",
+      33.3,
+      14.2
+    ],
+    [
+      "Bearing3_5",
+      41.6,
+      19.9
+    ]
+  ]
+}

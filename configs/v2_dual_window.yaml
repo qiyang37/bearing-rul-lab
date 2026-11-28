@@ -1,0 +1,30 @@
+# v2 dual-window ensemble — pre-registered configuration
+# 判据与终判见 docs/PREREG-dual-window.md（跑前冻结，跑后未改一字）
+
+model: dual_window_ensemble
+formula: "pred = mean(mean(hand@W10, emb@W10), mean(hand@W20, emb@W20)), clip [0,125]"
+
+windows: [10, 20]
+hand_features: [rms, kurt, env, D]
+encoder:
+  arch: "Conv1d 2-32-64-96-128 (k=128/64/32/16, s=8/4/4/4) + GAP + Linear(128,32)"
+  pretext: "per-snapshot min(RUL,125) regression"
+  epochs: 60
+  optimizer: {name: adam, lr: 0.001, batch: 32}
+downstream: {model: HistGradientBoostingRegressor, input: "flattened windows"}
+
+eval:
+  protocol: "15-fold leave-one-bearing-out (LOBO); encoder retrained per fold"
+  data: "XJTU-SY, 15 run-to-failure bearings, 9216 snapshots"
+  label: "min((N-1-t), 125)"
+  scoring_window: "overlap segment t >= 19 (dual-window time-axis alignment)"
+  gates:  # frozen pre-run
+    degradation_mae: "< 40.6"
+    wins: ">= 10/15 vs GBDT(hand)@W10"
+    degradation_phm08: "<= 4.49e6"
+  seeds: [42, 43, 44]
+
+result:  # 3/3 seeds × 3 gates = stable (A-line)
+  seed42: {mae: 33.48, phm08: 6.04e5, wins: "10/15"}
+  seed43: {mae: 38.72, phm08: 3.23e6, wins: "10/15"}
+  seed44: {mae: 35.67, phm08: 1.17e6, wins: "10/15"}

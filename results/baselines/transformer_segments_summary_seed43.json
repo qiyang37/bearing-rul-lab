@@ -1,0 +1,140 @@
+{
+  "window": 10,
+  "rul_cap": 125.0,
+  "epochs": 150,
+  "base_seed": 43,
+  "device": "cuda",
+  "d_model": 32,
+  "nhead": 4,
+  "layers": 2,
+  "note": "degradation = y < 125; capped = y == 125; gbdt recomputed in-fold",
+  "summary": [
+    {
+      "segment": "all",
+      "model": "transformer",
+      "mean_bearing_mae": 34.20150688282067,
+      "mean_bearing_rmse": 41.75590995214427,
+      "phm08_total": 6279081.634327644,
+      "n": 9081
+    },
+    {
+      "segment": "all",
+      "model": "gbdt",
+      "mean_bearing_mae": 37.99145300704718,
+      "mean_bearing_rmse": 45.41208972926022,
+      "phm08_total": 6279118.88717901,
+      "n": 9081
+    },
+    {
+      "segment": "degradation",
+      "model": "transformer",
+      "mean_bearing_mae": 39.45532877271507,
+      "mean_bearing_rmse": 45.82440491167565,
+      "phm08_total": 4897695.968905921,
+      "n": 1658
+    },
+    {
+      "segment": "degradation",
+      "model": "gbdt",
+      "mean_bearing_mae": 40.58724227626441,
+      "mean_bearing_rmse": 46.37037723020747,
+      "phm08_total": 4487768.123345501,
+      "n": 1658
+    },
+    {
+      "segment": "capped",
+      "model": "transformer",
+      "mean_bearing_mae": 16.84020210599873,
+      "mean_bearing_rmse": 21.158308605250955,
+      "phm08_total": 1381385.6654217218,
+      "n": 7423
+    },
+    {
+      "segment": "capped",
+      "model": "gbdt",
+      "mean_bearing_mae": 21.60132351329804,
+      "mean_bearing_rmse": 27.598269072141342,
+      "phm08_total": 1791350.7638335081,
+      "n": 7423
+    }
+  ],
+  "degradation_tf_wins_vs_gbdt": [
+    [
+      "Bearing1_3",
+      23.2,
+      46.5
+    ],
+    [
+      "Bearing1_5",
+      90.1,
+      93.3
+    ],
+    [
+      "Bearing2_3",
+      57.3,
+      58.8
+    ],
+    [
+      "Bearing3_1",
+      15.6,
+      20.0
+    ],
+    [
+      "Bearing3_3",
+      40.3,
+      43.8
+    ],
+    [
+      "Bearing3_5",
+      11.0,
+      19.9
+    ]
+  ],
+  "degradation_tf_losses_vs_gbdt": [
+    [
+      "Bearing1_1",
+      24.6,
+      23.5
+    ],
+    [
+      "Bearing1_2",
+      14.6,
+      12.7
+    ],
+    [
+      "Bearing1_4",
+      68.2,
+      67.9
+    ],
+    [
+      "Bearing2_1",
+      39.3,
+      36.0
+    ],
+    [
+      "Bearing2_2",
+      17.2,
+      12.6
+    ],
+    [
+      "Bearing2_4",
+      73.7,
+      73.6
+    ],
+    [
+      "Bearing2_5",
+      54.3,
+      47.8
+    ],
+    [
+      "Bearing3_2",
+      38.8,
+      38.1
+    ],
+    [
+      "Bearing3_4",
+      23.7,
+      14.2
+    ]
+  ]
+}

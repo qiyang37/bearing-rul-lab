@@ -1,0 +1,9 @@
+src/pipeline/data/
+src/pipeline/deploy_ssl/
+__pycache__/
+*.pyc
+.venv*/
+*.npy
+*.npz
+!results/**
+
